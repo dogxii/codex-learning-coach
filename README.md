@@ -14,10 +14,24 @@ Teach by doing. Keep the learner in the editor. One task, one checkpoint, one ne
 
 ## Install
 
-Link the skill into your local Codex skills directory:
+### Agent install
+
+If your coding agent can manage local skills, let it install this repo for you.
+
+Open Codex / Claude Code / Hermes / similar tools and hand it this line:
+
+```text
+Install the learning-coach Codex skill for me: https://github.com/dogxii/codex-learning-coach
+```
+
+The agent should place `learning-coach/` into the host's skills directory and make it available as a normal skill.
+
+### Manual install
+
+Copy it directly:
 
 ```bash
-ln -sfn "$(pwd)/learning-coach" ~/.codex/skills/learning-coach
+cp -R learning-coach ~/.codex/skills/learning-coach
 ```
 
 ## Use

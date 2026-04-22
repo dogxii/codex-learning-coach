@@ -1,0 +1,4 @@
+interface:
+  display_name: "Learning Coach"
+  short_description: "Coach programming study through short task loops"
+  default_prompt: "Coach me while I learn a programming language, framework, or tool. Use short task loops, checkpoint-based feedback, progressive hints, and evidence-based reinforcement instead of jumping straight to the full answer."
